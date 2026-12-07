@@ -1,0 +1,455 @@
+{
+ "title": "Venturesteez",
+ "subtitle": "Editor QC",
+ "ratio": "0.5625",
+ "groups": {
+  "n01": "N01 \u00b7 Quick Matching Looks",
+  "n02": "N02 \u00b7 Male Outfit And Detail",
+  "n03": "N03 \u00b7 Female Lookbook",
+  "n04": "N04 \u00b7 Movement And Accessories"
+ },
+ "order": [
+  "n01",
+  "n02",
+  "n03",
+  "n04"
+ ],
+ "items": [
+  {
+   "title": "Quick Matching Looks",
+   "tag": "Claude",
+   "tagAlt": false,
+   "meta": [
+    "Uploaded film"
+   ],
+   "short": "CF",
+   "id": "n01-film-claude",
+   "group": "n01",
+   "kind": "video",
+   "dur": 11.12,
+   "audio": true,
+   "shots": [
+    0.0,
+    1.6,
+    3.033,
+    4.45,
+    5.15,
+    5.85,
+    7.283,
+    8.7
+   ],
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Quick Matching Looks",
+   "tag": "Gemini 4 Neon",
+   "tagAlt": true,
+   "meta": [
+    "Uploaded film"
+   ],
+   "short": "GF",
+   "id": "n01-film-gemini",
+   "group": "n01",
+   "kind": "video",
+   "dur": 11.12,
+   "audio": true,
+   "shots": [
+    0.0,
+    0.917,
+    1.633,
+    2.333,
+    3.05,
+    3.75,
+    4.467,
+    5.167,
+    5.817,
+    6.6,
+    8.017,
+    9.433
+   ],
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Quick Matching Looks",
+   "tag": "Claude",
+   "tagAlt": false,
+   "meta": [
+    "Camera selects"
+   ],
+   "short": "CC",
+   "id": "n01-camera-claude",
+   "group": "n01",
+   "kind": "video",
+   "dur": 11.12,
+   "audio": true,
+   "shots": [
+    0.0,
+    1.6,
+    3.033,
+    4.45,
+    5.15,
+    5.85,
+    7.283,
+    8.7,
+    9.4
+   ],
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Quick Matching Looks",
+   "tag": "Gemini 4 Neon",
+   "tagAlt": true,
+   "meta": [
+    "Camera selects"
+   ],
+   "short": "GC",
+   "id": "n01-camera-gemini",
+   "group": "n01",
+   "kind": "video",
+   "dur": 11.12,
+   "audio": true,
+   "shots": [
+    0.0,
+    0.917,
+    1.633,
+    2.333,
+    3.05,
+    3.75,
+    4.467,
+    5.167,
+    5.817,
+    6.6,
+    8.017,
+    9.433
+   ],
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Male Outfit And Detail",
+   "tag": "Claude",
+   "tagAlt": false,
+   "meta": [
+    "Uploaded film"
+   ],
+   "short": "CF",
+   "id": "n02-film-claude",
+   "group": "n02",
+   "kind": "video",
+   "dur": 10.2,
+   "audio": true,
+   "shots": [
+    0.0,
+    2.617,
+    3.617,
+    4.933,
+    6.65,
+    8.25
+   ],
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Male Outfit And Detail",
+   "tag": "Gemini 4 Neon",
+   "tagAlt": true,
+   "meta": [
+    "Uploaded film"
+   ],
+   "short": "GF",
+   "id": "n02-film-gemini",
+   "group": "n02",
+   "kind": "video",
+   "dur": 10.2,
+   "audio": true,
+   "shots": [
+    0.0,
+    0.933,
+    2.067,
+    2.933,
+    4.083,
+    5.25,
+    6.4,
+    7.55,
+    8.7,
+    9.283
+   ],
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Male Outfit And Detail",
+   "tag": "Claude",
+   "tagAlt": false,
+   "meta": [
+    "Camera selects"
+   ],
+   "short": "CC",
+   "id": "n02-camera-claude",
+   "group": "n02",
+   "kind": "video",
+   "dur": 10.2,
+   "audio": true,
+   "shots": [
+    0.0,
+    2.05,
+    3.2,
+    4.35,
+    5.5,
+    6.65,
+    7.8,
+    8.95
+   ],
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Male Outfit And Detail",
+   "tag": "Gemini 4 Neon",
+   "tagAlt": true,
+   "meta": [
+    "Camera selects"
+   ],
+   "short": "GC",
+   "id": "n02-camera-gemini",
+   "group": "n02",
+   "kind": "video",
+   "dur": 10.2,
+   "audio": true,
+   "shots": [
+    0.0,
+    0.933,
+    2.067,
+    2.933,
+    4.083,
+    5.25,
+    6.4,
+    7.55,
+    8.7,
+    9.283
+   ],
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Female Lookbook",
+   "tag": "Claude",
+   "tagAlt": false,
+   "meta": [
+    "Uploaded film"
+   ],
+   "short": "CF",
+   "id": "n03-film-claude",
+   "group": "n03",
+   "kind": "video",
+   "dur": 10.06,
+   "audio": true,
+   "shots": [
+    0.0,
+    2.617,
+    4.25,
+    6.483,
+    7.4,
+    8.1
+   ],
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Female Lookbook",
+   "tag": "Gemini 4 Neon",
+   "tagAlt": true,
+   "meta": [
+    "Uploaded film"
+   ],
+   "short": "GF",
+   "id": "n03-film-gemini",
+   "group": "n03",
+   "kind": "video",
+   "dur": 10.07,
+   "audio": true,
+   "shots": [
+    0.0,
+    1.233,
+    2.85,
+    4.45,
+    5.267,
+    6.083,
+    6.883,
+    7.683,
+    8.5,
+    9.1
+   ],
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Female Lookbook",
+   "tag": "Claude",
+   "tagAlt": false,
+   "meta": [
+    "Camera selects"
+   ],
+   "short": "CC",
+   "id": "n03-camera-claude",
+   "group": "n03",
+   "kind": "video",
+   "dur": 10.06,
+   "audio": true,
+   "shots": [
+    0.0,
+    3.233,
+    4.85,
+    6.483,
+    7.4,
+    8.1,
+    8.867
+   ],
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Female Lookbook",
+   "tag": "Gemini 4 Neon",
+   "tagAlt": true,
+   "meta": [
+    "Camera selects"
+   ],
+   "short": "GC",
+   "id": "n03-camera-gemini",
+   "group": "n03",
+   "kind": "video",
+   "dur": 10.07,
+   "audio": true,
+   "shots": [
+    0.0,
+    1.233,
+    2.85,
+    4.45,
+    5.267,
+    6.083,
+    6.883,
+    7.683,
+    8.5,
+    9.1
+   ],
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Movement And Accessories",
+   "tag": "Claude",
+   "tagAlt": false,
+   "meta": [
+    "Uploaded film"
+   ],
+   "short": "CF",
+   "id": "n04-film-claude",
+   "group": "n04",
+   "kind": "video",
+   "dur": 11.82,
+   "audio": true,
+   "shots": [
+    0.0,
+    2.15,
+    3.75,
+    5.1,
+    7.383,
+    8.967,
+    10.117
+   ],
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Movement And Accessories",
+   "tag": "Gemini 4 Neon",
+   "tagAlt": true,
+   "meta": [
+    "Uploaded film"
+   ],
+   "short": "GF",
+   "id": "n04-film-gemini",
+   "group": "n04",
+   "kind": "video",
+   "dur": 11.83,
+   "audio": true,
+   "shots": [
+    0.0,
+    1.033,
+    2.183,
+    2.85,
+    3.767,
+    4.683,
+    5.583,
+    6.483,
+    7.4,
+    8.3,
+    9.0,
+    10.117,
+    11.033
+   ],
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Movement And Accessories",
+   "tag": "Claude",
+   "tagAlt": false,
+   "meta": [
+    "Camera selects"
+   ],
+   "short": "CC",
+   "id": "n04-camera-claude",
+   "group": "n04",
+   "kind": "video",
+   "dur": 11.82,
+   "audio": true,
+   "shots": [
+    0.0,
+    2.15,
+    3.75,
+    5.35,
+    7.383,
+    8.967,
+    10.117
+   ],
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Movement And Accessories",
+   "tag": "Gemini 4 Neon",
+   "tagAlt": true,
+   "meta": [
+    "Camera selects"
+   ],
+   "short": "GC",
+   "id": "n04-camera-gemini",
+   "group": "n04",
+   "kind": "video",
+   "dur": 11.83,
+   "audio": true,
+   "shots": [
+    0.0,
+    1.033,
+    2.183,
+    2.85,
+    3.767,
+    4.683,
+    5.583,
+    6.483,
+    7.4,
+    8.3,
+    9.0,
+    10.117,
+    11.033
+   ],
+   "w": 1080,
+   "h": 1920
+  }
+ ]
+}
