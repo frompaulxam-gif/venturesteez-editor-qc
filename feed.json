@@ -3,18 +3,77 @@
  "subtitle": "Editor QC",
  "ratio": "0.5625",
  "groups": {
+  "dirty-diana": "Dirty Diana",
   "n01": "N01 \u00b7 Quick Matching Looks",
   "n02": "N02 \u00b7 Male Outfit And Detail",
   "n03": "N03 \u00b7 Female Lookbook",
   "n04": "N04 \u00b7 Movement And Accessories"
  },
  "order": [
+  "dirty-diana",
   "n01",
   "n02",
   "n03",
   "n04"
  ],
  "items": [
+  {
+   "title": "Dirty Diana",
+   "tag": "Claude",
+   "tagAlt": false,
+   "meta": [
+    "Bowed to Arrived"
+   ],
+   "short": "C",
+   "id": "dirty-diana-claude",
+   "group": "dirty-diana",
+   "kind": "video",
+   "dur": 17.183,
+   "audio": true,
+   "shots": [
+    0.0,
+    2.683,
+    3.6,
+    4.517,
+    5.917,
+    7.25,
+    8.867,
+    10.1,
+    11.617,
+    12.733,
+    14.117
+   ],
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Dirty Diana",
+   "tag": "Antigravity",
+   "tagAlt": true,
+   "meta": [
+    "Archive to Street"
+   ],
+   "short": "A",
+   "id": "dirty-diana-antigravity",
+   "group": "dirty-diana",
+   "kind": "video",
+   "dur": 17.183,
+   "audio": true,
+   "shots": [
+    0.0,
+    1.533,
+    3.583,
+    5.417,
+    7.017,
+    8.4,
+    9.767,
+    11.617,
+    12.85,
+    15.267
+   ],
+   "w": 1080,
+   "h": 1920
+  },
   {
    "title": "Quick Matching Looks",
    "tag": "Claude",
