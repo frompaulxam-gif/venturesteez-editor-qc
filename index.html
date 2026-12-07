@@ -201,7 +201,7 @@ kbd{font:inherit;font-size:11px;padding:1px 5px;border:1px solid var(--line);bor
   <div class="list"><div class="shots" id="shots"></div><ul class="nlist" id="nlist"></ul></div>
 </section>
 
-<script src="config.js?v=1796678657"></script>
+<script src="config.js?v=1796685150"></script>
 <script>
 "use strict";
 const $=s=>document.querySelector(s);
@@ -457,12 +457,17 @@ document.addEventListener("keydown",e=>{if(e.target.matches("input,textarea"))re
 document.addEventListener("visibilitychange",()=>{const v=curVideo();if(!v||cur<0)return;if(document.hidden)v.pause();else if(!slides[cur].querySelector(".paused.show"))v.play().catch(()=>{});if(document.hidden&&dirty)sync(false)});
 $("#soundIcon").innerHTML=ICON_OFF;$("#soundLbl").textContent="Muted";
 
-fetch("feed.json?v=1796678657",{cache:"no-store"}).then(r=>r.json()).then(async d=>{items=d.items;cats=d.groups;order=d.order;feedTitle=d.title||"Review";
+fetch("feed.json?v=1796685150",{cache:"no-store"}).then(r=>r.json()).then(async d=>{items=d.items;cats=d.groups;order=d.order;feedTitle=d.title||"Review";
   document.title=feedTitle;$("#brand").innerHTML=esc(d.title||"Review")+(d.subtitle?" <span>"+esc(d.subtitle)+"</span>":"");
   if(d.ratio)document.documentElement.style.setProperty("--ar",d.ratio);clipCache.start(items,Math.max(0,items.findIndex(x=>!vote(x.id))));build();
   if(!HAS_CFG||!CONFIG.store)setSync("","Saved on this device only. Use Copy list to send your picks.");
   else try{const remote=await readRemote();if(remote&&merge(remote)){persist();updateAll()}setSync("ok","Saved to the link")}catch(e){setSync("err","Offline. Votes keep on this device.")}
-  const first=items.findIndex(x=>!vote(x.id));if(first>0){go(first,true);toast("Picked up where you left off")}else activate(0);
+  const requested=new URLSearchParams(location.search).get("review");
+  const group=requested==="revisions"?"review-revisions":requested;
+  const validGroup=group&&Object.hasOwn(cats,group);
+  let first=items.findIndex(x=>(!validGroup||x.group===group)&&!vote(x.id));
+  if(first<0&&validGroup)first=items.findIndex(x=>x.group===group);
+  if(first>0){go(first,true);toast("Picked up where you left off")}else activate(0);
 }).catch(()=>{$("#feed").innerHTML='<p style="padding:40vh 24px 0;text-align:center">The feed did not load. Refresh to try again.</p>'});
 </script>
 </body>

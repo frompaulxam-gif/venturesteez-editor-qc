@@ -3,6 +3,7 @@
  "subtitle": "Editor QC",
  "ratio": "0.5625",
  "groups": {
+  "review-revisions": "New edits",
   "dirty-diana": "Dirty Diana",
   "n01": "N01 \u00b7 Quick Matching Looks",
   "n02": "N02 \u00b7 Male Outfit And Detail",
@@ -10,6 +11,7 @@
   "n04": "N04 \u00b7 Movement And Accessories"
  },
  "order": [
+  "review-revisions",
   "dirty-diana",
   "n01",
   "n02",
@@ -17,6 +19,116 @@
   "n04"
  ],
  "items": [
+  {
+   "id": "revision-diana",
+   "group": "review-revisions",
+   "title": "Dirty Diana",
+   "tag": "Revision",
+   "tagAlt": false,
+   "meta": [
+    "Quick Matching Looks sequence"
+   ],
+   "short": "R",
+   "shots": [
+    0.0,
+    1.067,
+    1.767,
+    2.433,
+    2.917,
+    3.583,
+    4.283,
+    5.0,
+    5.55,
+    6.383,
+    7.733,
+    9.1
+   ],
+   "kind": "video",
+   "dur": 11.133,
+   "audio": true,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "id": "revision-walk",
+   "group": "review-revisions",
+   "title": "Walking at normal speed",
+   "tag": "Revision",
+   "tagAlt": false,
+   "meta": [
+    "Shot 7 at 1\u00d7"
+   ],
+   "short": "R",
+   "shots": [
+    0.0,
+    0.917,
+    1.633,
+    2.333,
+    3.05,
+    3.75,
+    4.467,
+    5.167,
+    5.817,
+    6.6,
+    8.017,
+    9.433
+   ],
+   "kind": "video",
+   "dur": 11.117,
+   "audio": true,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "id": "revision-patch",
+   "group": "review-revisions",
+   "title": "Slow patch reveal",
+   "tag": "Revision",
+   "tagAlt": false,
+   "meta": [
+    "CapCut optical flow"
+   ],
+   "short": "R",
+   "shots": [
+    0.0,
+    2.617,
+    3.617,
+    4.933,
+    6.65,
+    8.25
+   ],
+   "kind": "video",
+   "dur": 10.2,
+   "audio": true,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "id": "revision-collar",
+   "group": "review-revisions",
+   "title": "Slow collar reveal",
+   "tag": "Revision",
+   "tagAlt": false,
+   "meta": [
+    "Shirt detail and slow collar ending"
+   ],
+   "short": "R",
+   "shots": [
+    0.0,
+    1.6,
+    3.033,
+    4.45,
+    5.15,
+    5.85,
+    7.283,
+    8.7
+   ],
+   "kind": "video",
+   "dur": 11.117,
+   "audio": true,
+   "w": 1080,
+   "h": 1920
+  },
   {
    "title": "Dirty Diana",
    "tag": "Claude",
