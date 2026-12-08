@@ -3,6 +3,7 @@
  "subtitle": "Editor QC",
  "ratio": "0.5625",
  "groups": {
+  "sony-camera": "Sony camera",
   "review-revisions": "New edits",
   "dirty-diana": "Dirty Diana",
   "n01": "N01 \u00b7 Quick Matching Looks",
@@ -11,6 +12,7 @@
   "n04": "N04 \u00b7 Movement And Accessories"
  },
  "order": [
+  "sony-camera",
   "review-revisions",
   "dirty-diana",
   "n01",
@@ -19,6 +21,34 @@
   "n04"
  ],
  "items": [
+  {
+   "id": "sony-dirty-diana",
+   "group": "sony-camera",
+   "title": "Dirty Diana",
+   "tag": "Sony \u03b16700",
+   "tagAlt": false,
+   "meta": [
+    "Graded camera cut"
+   ],
+   "short": "S",
+   "shots": [
+    0.0,
+    1.08,
+    1.76,
+    2.68,
+    3.6,
+    4.52,
+    5.4,
+    7.24,
+    8.2,
+    9.76
+   ],
+   "kind": "video",
+   "dur": 11.12,
+   "audio": true,
+   "w": 1080,
+   "h": 1920
+  },
   {
    "id": "revision-diana",
    "group": "review-revisions",

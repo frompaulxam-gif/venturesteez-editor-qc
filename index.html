@@ -201,7 +201,7 @@ kbd{font:inherit;font-size:11px;padding:1px 5px;border:1px solid var(--line);bor
   <div class="list"><div class="shots" id="shots"></div><ul class="nlist" id="nlist"></ul></div>
 </section>
 
-<script src="config.js?v=1796685150"></script>
+<script src="config.js?v=1796695572"></script>
 <script>
 "use strict";
 const $=s=>document.querySelector(s);
@@ -457,7 +457,7 @@ document.addEventListener("keydown",e=>{if(e.target.matches("input,textarea"))re
 document.addEventListener("visibilitychange",()=>{const v=curVideo();if(!v||cur<0)return;if(document.hidden)v.pause();else if(!slides[cur].querySelector(".paused.show"))v.play().catch(()=>{});if(document.hidden&&dirty)sync(false)});
 $("#soundIcon").innerHTML=ICON_OFF;$("#soundLbl").textContent="Muted";
 
-fetch("feed.json?v=1796685150",{cache:"no-store"}).then(r=>r.json()).then(async d=>{items=d.items;cats=d.groups;order=d.order;feedTitle=d.title||"Review";
+fetch("feed.json?v=1796695572",{cache:"no-store"}).then(r=>r.json()).then(async d=>{items=d.items;cats=d.groups;order=d.order;feedTitle=d.title||"Review";
   document.title=feedTitle;$("#brand").innerHTML=esc(d.title||"Review")+(d.subtitle?" <span>"+esc(d.subtitle)+"</span>":"");
   if(d.ratio)document.documentElement.style.setProperty("--ar",d.ratio);clipCache.start(items,Math.max(0,items.findIndex(x=>!vote(x.id))));build();
   if(!HAS_CFG||!CONFIG.store)setSync("","Saved on this device only. Use Copy list to send your picks.");
